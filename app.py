@@ -13,7 +13,6 @@ from scraper import Product, ScraperError, is_valid_amazon_url, scrape_product
 configure_logging()
 logger = logging.getLogger("app")
 
-
 st.set_page_config(
     page_title="AI Product Review Analyzer",
     page_icon="🛍️",
@@ -59,7 +58,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
-
 
 with st.sidebar:
     st.header("⚙️ Settings")
